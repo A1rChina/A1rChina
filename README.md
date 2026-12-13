@@ -3,12 +3,12 @@
 Hey there! I'm a passionate **Crypto Trader** riding the blockchain waves 🌊!
 
 ## 🌟 Live Market Snapshot
-*Last Updated: Sat, 12 Dec 2026 21:44:32 UTC* ⏰
+*Last Updated: Sun, 13 Dec 2026 12:11:22 UTC* ⏰
 
 | Coin       | Price (USD)    | Trend  |
 |------------|----------------|--------|
-| **Bitcoin (BTC)** ₿ | $47963.00 (2.84%) | ➡️ |
-| **Ethereum (ETH)** Ξ | $1467.11 (1.77%) | ➡️ |
+| **Bitcoin (BTC)** ₿ | $47543.00 (-0.20%) | ➡️ |
+| **Ethereum (ETH)** Ξ | $1469.39 (0.38%) | ➡️ |
 
 ## 🛠️ Tech Stack & Skills
 - **Languages**: Go, Python, JavaScript 💻
